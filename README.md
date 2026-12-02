@@ -43,9 +43,7 @@ Encoder feedback → Position and speed calculation → PID controller → PWM g
 ## 7. Repository Structure
 
 - Core/: STM32 application source code
-- Drivers/: Peripheral and display drivers
-- Documentation/: Architecture and technical documentation
-- Images/: Robot photographs and experimental results
+- Documentation/: AEA_EXTI_2-1.pdf / SEA - F2 - Timers-1.pdf /Systèmes Embarqués-PWM-1.pdf
 
 ## 8. Author
 
